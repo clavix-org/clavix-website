@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clavix Approve — Assistance / Support</title>
+  <meta name="description" content="Aide pour l'application Clavix Approve : appairage, notifications, abonnement, contact. Help for the Clavix Approve app: pairing, notifications, subscription, contact.">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://clavix.org/approve/support/">
+  <meta name="color-scheme" content="light dark">
+  <style>
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 100 900;
+      font-display: swap;
+      src: url('../../assets/fonts/inter-latin.woff2') format('woff2');
+    }
+    :root {
+      --ground: #f4f6f6;
+      --paper: #ffffff;
+      --ink: #16191a;
+      --ink-2: #2e3538;
+      --muted: #5f696d;
+      --hair: #d8dcdc;
+      --acc: #0d7f81;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ground: #171a1b;
+        --paper: #1f2425;
+        --ink: #eceff0;
+        --ink-2: #c9d0d2;
+        --muted: #a3adb0;
+        --hair: #353c3e;
+        --acc: #5cc2bf;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--ground);
+      color: var(--ink-2);
+      font: 16px/1.6 'Inter', system-ui, sans-serif;
+    }
+    main {
+      max-width: 46rem;
+      margin: 0 auto;
+      padding: 3rem 1rem 4rem;
+    }
+    article {
+      background: var(--paper);
+      border: 1px solid var(--hair);
+      border-radius: 12px;
+      padding: 2rem clamp(1rem, 4vw, 2.5rem);
+      margin-bottom: 2rem;
+    }
+    h1, h2 { color: var(--ink); line-height: 1.25; }
+    h1 { font-size: 1.75rem; margin: 0 0 .25rem; }
+    h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
+    p, li { max-width: 65ch; }
+    a { color: var(--acc); }
+    .meta { color: var(--muted); font-size: .9rem; margin: 0 0 1.5rem; }
+    .lang { color: var(--muted); font-size: .9rem; margin-bottom: 1.5rem; }
+    ul { padding-left: 1.25rem; }
+  </style>
+</head>
+<body>
+<main>
+  <p class="lang"><a href="#fr">Français</a> · <a href="#en">English</a> · <a href="../../">clavix.org</a></p>
+
+  <article id="fr" lang="fr">
+    <h1>Clavix Approve — assistance</h1>
+    <p class="meta">Une question, un problème : <a href="mailto:support@clavix.org">support@clavix.org</a></p>
+
+    <p>Clavix Approve permet d'approuver depuis un iPhone, avec Face ID, les connexions SSH de vos ordinateurs. La clé reste dans la puce sécurisée de l'iPhone.</p>
+
+    <h2>Premiers pas</h2>
+    <ul>
+      <li>Sur l'ordinateur, ouvrez <a href="../../">Clavix</a>, puis l'appairage du téléphone dans ses réglages SSH. Un QR code s'affiche.</li>
+      <li>Dans Clavix Approve, touchez + et scannez le QR code. Vérifiez que les six chiffres sont les mêmes des deux côtés, puis confirmez.</li>
+      <li>Si le téléphone signe avec sa propre clé (coffre verrouillé), installez la clé publique affichée par Clavix dans le fichier <code>authorized_keys</code> de vos serveurs.</li>
+    </ul>
+
+    <h2>Je ne reçois pas de notification</h2>
+    <ul>
+      <li>Vérifiez dans Réglages &gt; Notifications que Clavix Approve y est autorisé.</li>
+      <li>Ouvrez l'application : une demande en attente s'y affiche même sans notification.</li>
+      <li>Sur l'ordinateur, regardez l'icône Clavix de la zone de notification : un point orange et une ligne dans son menu indiquent pourquoi une demande n'est pas partie.</li>
+    </ul>
+
+    <h2>ssh répond « agent refused operation »</h2>
+    <ul>
+      <li>La clé du téléphone ne sert que pour des connexions SSH, entre un client et un serveur OpenSSH 8.9 ou plus récents. Avec un serveur plus ancien, Clavix refuse la demande et l'indique dans ses réglages SSH.</li>
+      <li>Si la machine est « non couverte », voyez la section suivante.</li>
+    </ul>
+
+    <h2>Abonnement</h2>
+    <ul>
+      <li>Les machines appairées par le relais hébergé (approve.clavix.org) demandent un abonnement. Avec votre propre relais, l'application est gratuite.</li>
+      <li>« Non couverte » sur une machine : ouvrez Réglages &gt; Abonnement dans l'application. Vous y trouverez la raison, et « Renvoyer l'abonnement au relais » ou « Restaurer les achats ».</li>
+      <li>Limite de machines atteinte : oubliez une machine que vous n'utilisez plus, ou passez à la formule supérieure.</li>
+      <li>Pour modifier ou résilier l'abonnement : Réglages de l'iPhone &gt; votre nom &gt; Abonnements. Les remboursements sont traités par Apple (<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>).</li>
+    </ul>
+
+    <h2>Nouveau visage, nouvelle empreinte, nouvel iPhone</h2>
+    <p>La clé est liée à Face ID ou Touch ID tels qu'ils étaient réglés à sa création, et ne quitte pas l'iPhone. Après un nouvel enregistrement biométrique ou un changement d'iPhone, appairez de nouveau vos machines et installez la nouvelle clé sur vos serveurs.</p>
+
+    <h2>En savoir plus</h2>
+    <ul>
+      <li><a href="../privacy/">Politique de confidentialité</a></li>
+      <li>Conditions d'utilisation : le <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">contrat de licence standard d'Apple</a></li>
+      <li>Code source et signalement d'un défaut : <a href="https://github.com/clavix-org/clavix-approve">github.com/clavix-org/clavix-approve</a></li>
+    </ul>
+  </article>
+
+  <article id="en" lang="en">
+    <h1>Clavix Approve — support</h1>
+    <p class="meta">A question, a problem: <a href="mailto:support@clavix.org">support@clavix.org</a></p>
+
+    <p>Clavix Approve lets you approve your computers' SSH logins from an iPhone, with Face ID. The key stays in the iPhone's Secure Enclave.</p>
+
+    <h2>Getting started</h2>
+    <ul>
+      <li>On the computer, open <a href="../../">Clavix</a>, then the phone pairing in its SSH settings. A QR code appears.</li>
+      <li>In Clavix Approve, tap + and scan the QR code. Check that the six digits are the same on both sides, then confirm.</li>
+      <li>If the phone signs with its own key (locked vault), install the public key Clavix shows in your servers' <code>authorized_keys</code> file.</li>
+    </ul>
+
+    <h2>I get no notification</h2>
+    <ul>
+      <li>Check in Settings &gt; Notifications that Clavix Approve is allowed.</li>
+      <li>Open the app: a waiting request shows there even without a notification.</li>
+      <li>On the computer, look at the Clavix tray icon: an amber dot and a line in its menu say why a request did not leave.</li>
+    </ul>
+
+    <h2>ssh answers "agent refused operation"</h2>
+    <ul>
+      <li>The phone's key only works for SSH logins, between a client and a server both running OpenSSH 8.9 or later. With an older server, Clavix refuses the request and says so in its SSH settings.</li>
+      <li>If the machine is "not covered", see the next section.</li>
+    </ul>
+
+    <h2>Subscription</h2>
+    <ul>
+      <li>Machines paired through the hosted relay (approve.clavix.org) need a subscription. With a relay of your own, the app is free.</li>
+      <li>A machine shown as not covered (« Non couverte »): open Réglages &gt; Abonnement in the app. It gives the reason, with "send the subscription to the relay again" and "restore purchases".</li>
+      <li>Machine limit reached: forget a machine you no longer use, or move to the higher plan.</li>
+      <li>To change or cancel the subscription: iPhone Settings &gt; your name &gt; Subscriptions. Refunds are handled by Apple (<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>).</li>
+    </ul>
+
+    <h2>New face, new fingerprint, new iPhone</h2>
+    <p>The key is bound to Face ID or Touch ID as they were set when it was made, and never leaves the iPhone. After a new biometric enrolment or a change of iPhone, pair your machines again and install the new key on your servers.</p>
+
+    <h2>More</h2>
+    <ul>
+      <li><a href="../privacy/">Privacy policy</a></li>
+      <li>Terms of use: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's standard licence agreement</a></li>
+      <li>Source code and bug reports: <a href="https://github.com/clavix-org/clavix-approve">github.com/clavix-org/clavix-approve</a></li>
+    </ul>
+  </article>
+</main>
+</body>
+</html>
