@@ -111,7 +111,7 @@
                 View source
               </a>
             </div>
-            <p class="hero-meta"><span><b>Linux</b> AppImage, .deb, .rpm</span> <span><b>macOS</b> .dmg</span> <span><b>Windows</b> .exe, .msi</span><br>Built with <b>Tauri 2</b> · <b>GPL-3.0</b> · <a href="#download">All packages</a></p>
+            <p class="hero-meta"><span><b>Linux</b> AppImage, .deb, .rpm, Flatpak</span> <span><b>macOS</b> .dmg</span> <span><b>Windows</b> .exe, .msi</span><br>Built with <b>Tauri 2</b> · <b>GPL-3.0</b> · <a href="#download">All packages</a></p>
           </div>
         </div>
 
@@ -492,6 +492,8 @@
             <p class="dl-note">Not yet signed. Make the AppImage executable before the first run:</p>
             <div class="cmd"><div class="cmd-chip"><code><span class="cmd-ps" aria-hidden="true">$ </span>chmod +x clavix_*.AppImage</code><button type="button" class="copy" data-copy="chmod +x clavix_*.AppImage">Copy</button></div></div>
             <div class="cmd"><span class="cmd-label">Check the hash</span><div class="cmd-chip"><code><span class="cmd-ps" aria-hidden="true">$ </span>sha256sum clavix_*.AppImage</code><button type="button" class="copy" data-copy="sha256sum clavix_*.AppImage">Copy</button></div></div>
+            <div class="cmd"><span class="cmd-label">Or install the Flatpak</span><div class="cmd-chip"><code><span class="cmd-ps" aria-hidden="true">$ </span>flatpak install --user https://clavix-org.github.io/clavix/org.clavix.Clavix.flatpakref</code><button type="button" class="copy" data-copy="flatpak install --user https://clavix-org.github.io/clavix/org.clavix.Clavix.flatpakref">Copy</button></div></div>
+            <p class="dl-note">Clavix publishes its own signed Flatpak repository; <code>flatpak update</code> follows new releases. It is not on Flathub.</p>
           </div>
 
           <div class="dl-card" id="dl-macos" role="tabpanel" aria-labelledby="tab-macos" data-card="macos">
@@ -558,7 +560,7 @@
           </details>
           <details class="faq-item">
             <summary class="faq-q"><span>Which platforms are supported?</span> <svg class="chev" width="20" height="20" aria-hidden="true"><use href="#i-chev"/></svg></summary>
-            <div class="faq-a"><p>Linux (AppImage, .deb, .rpm), macOS (universal .dmg) and Windows (.exe / .msi). The embedded SSH agent works on all three: a Unix socket on Linux and macOS, and on Windows the OpenSSH named pipe plus PuTTY's Pageant. There is no mobile app: on your phone, keep using the official Bitwarden app against the same server. Both see the same vault, so whatever you file in Clavix shows up there after a sync.</p></div>
+            <div class="faq-a"><p>Linux (AppImage, .deb, .rpm, Flatpak), macOS (universal .dmg) and Windows (.exe / .msi). The embedded SSH agent works on all three: a Unix socket on Linux and macOS, and on Windows the OpenSSH named pipe plus PuTTY's Pageant. There is no mobile app: on your phone, keep using the official Bitwarden app against the same server. Both see the same vault, so whatever you file in Clavix shows up there after a sync.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-q"><span>Which languages does it speak?</span> <svg class="chev" width="20" height="20" aria-hidden="true"><use href="#i-chev"/></svg></summary>

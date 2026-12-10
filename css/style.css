@@ -631,7 +631,7 @@ html:not(.js) .dl-card + .dl-card { margin-top: 1rem; }
 .dl-pkg.dl-main:hover { background: var(--sel); }
 .dl-pkg.dl-main .dl-name { color: var(--sel-ink); }
 .dl-note { margin-top: 1rem; font-size: 0.875rem; color: var(--ink-2); }
-.cmd { margin-top: 0.75rem; display: grid; gap: 0.35rem; }
+.cmd { margin-top: 0.75rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.35rem; }
 .cmd-label { font-size: 0.8125rem; color: var(--muted); font-weight: 500; }
 .cmd-chip {
   display: flex; align-items: center; gap: 0.75rem;
